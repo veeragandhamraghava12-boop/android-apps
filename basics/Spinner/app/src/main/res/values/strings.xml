@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Spinner</string>
+    <string-array name="month">
+        <item>januray</item>
+        <item>february</item>
+        <item>march</item>
+        <item>april</item>
+        <item>may</item>
+        <item>june</item>
+        <item>july</item>
+        <item>august</item>
+        <item>septemeber</item>
+        <item>october</item>
+        <item>novemeber</item>
+        <item>december</item>
+    </string-array>
+</resources>

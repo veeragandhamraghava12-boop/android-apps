@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+     <item
+         android:id="@+id/miSettings"
+         android:title="Settings"
+         android:icon="@drawable/ic_settings_foreground"
+         app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/miLike"
+        android:title="Like"
+        android:icon="@drawable/ic_like_foreground"
+        app:showAsAction="always"/>
+    <item
+        android:id="@+id/miContact"
+        android:title="Add Conatct"
+        android:icon="@drawable/ic_contact_foreground"
+        app:showAsAction="always"/>
+    <item
+        android:id="@+id/miFeedBack"
+        android:title="Give FeedBack"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/miCloseApp"
+        android:title="Close App"
+        app:showAsAction="never"/>
+
+</menu>

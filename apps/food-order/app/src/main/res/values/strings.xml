@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">NalasBowl</string>
+    <string-array name="Toppings">
+        <item> RoastedCorn</item>
+        <item> Avocado</item>
+        <item> Cucumber</item>
+        <item> PickledOnions</item>
+        <item> PitaCrisps</item>
+        <item> CrumbledFeta</item>
+    </string-array>
+    <string-array name="Grains">
+        <item>SaffronBasmatiRice</item>
+        <item>BrownRice</item>
+        <item>BlackLentils</item>
+        <item>RightRice</item>
+    </string-array>
+    <string-array name="DipsBreads">
+        <item>Tzatziki</item>
+        <item>TraditionalHummus</item>
+        <item>CrazyFeta</item>
+        <item>Harissa</item>
+        <item>RedPepperHummus</item>
+    </string-array>
+    <string-array name="Dressings">
+        <item>YogurtDill</item>
+        <item>LemonHerbTahini</item>
+        <item>GreekVinaigrette</item>
+        <item>GarlicDressing</item>
+        <item>Skhug</item>
+        <item>HotHarissaVinaigrette</item>
+    </string-array>
+    <string-array name="Drinks">
+        <item>Water</item>
+        <item>ZeroCoke</item>
+        <item>RootBeer</item>
+        <item>WaterMelon</item>
+        <item>Lemonade</item>
+    </string-array>
+</resources>
